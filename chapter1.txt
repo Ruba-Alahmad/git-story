@@ -1,4 +1,4 @@
-2.Once upon a time, in a village named "Init", lived a brave adventurer named Git.
+11.Once upon a time, in a town named "Init", lived an enthusiastic explorer named Git.
 2.Git was well-known for his curiosity and eagerness to learn.
 3.He had one dream - to explore the mysterious world of Version Control.
 4.Hello I'm Ruba
