@@ -1,5 +1,3 @@
 3.Chapter 2: Git's Decision
 4.Git, after much contemplation, decided to leave his home in Init to explore the vast world of Version Control.
 2.His family and friends gathered to bid him farewell. It was an emotional moment, but Git was determined.
-6.Copy code
-7.Little did Git know, the adventures ahead were tougher than expected.
