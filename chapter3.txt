@@ -3,3 +3,4 @@
 2.Git was ready for his journey, prepared to face the trials ahead.
 2.Git took a deep breath as he stepped into the world of Version Control.
 3.He knew the journey wouldn't be easy, but he was ready.
+3.The first challenge Git faced was understanding the concepts of Version Control.
